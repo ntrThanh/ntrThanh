@@ -7,9 +7,9 @@
 <p align="center">
   <a href="https://github.com/ntrThanh">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=88C0D0&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh+%F0%9F%91%8B;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+%E2%80%A2+Systems;Love+everything!+%E2%9C%A8" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh+%F0%9F%91%8B;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+%E2%80%A2+Systems;Love+everything!+%E2%9C%A8" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh+%F0%9F%91%8B;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Full-Stack+%E2%80%A2+Systems;Love+everything!+%E2%9C%A8" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=88C0D0&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" alt="Typing SVG" />
     </picture>
   </a>
 </p>
@@ -25,59 +25,38 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2E3440,50:88C0D0,100:2E3440&height=2" alt="divider" />
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 Exploring **Computer Vision**, **Document Analysis & OCR**, **Multi-Object Tracking**, and **Edge AI** deployment (**ONNX**, **Qualcomm AI Runtime**).
-- 🧠 Building **NLP & Multimodal AI** systems — from multilingual transformers to medical RAG, STT, and TTS backends.
-- 🛠️ Enjoy crafting fast web, backend, and desktop tools with **Python**, **Rust**, **TypeScript**, **PySide6 (Qt)**, and **Neovim** on **Linux**.
-- ⚡ Motto: *"Love everything!"*
+- Working on Computer Vision, Document Analysis, Multi-Object Tracking, and Edge AI deployment (ONNX, Qualcomm AI Runtime).
+- Building NLP and Multimodal AI systems, including RAG, speech-to-text, and text-to-speech services.
+- Developing web, backend, and desktop tools with Python, Rust, TypeScript, and Neovim on Linux.
 
 ---
 
-## 🧰 Tech Stack & Tools
+## Tech Stack
 
-#### 🤖 AI, Computer Vision & Edge Runtime
+#### AI & Edge
 <p>
   <img src="assets/badges/pytorch.svg" alt="PyTorch" />
   <img src="assets/badges/onnx.svg" alt="ONNX" />
   <img src="assets/badges/qualcomm-ai-runtime.svg" alt="Qualcomm AI Runtime" />
   <img src="assets/badges/opencv.svg" alt="OpenCV" />
   <img src="assets/badges/ultralytics-yolo.svg" alt="Ultralytics YOLO" />
-  <img src="assets/badges/hugging-face.svg" alt="Hugging Face" />
   <img src="assets/badges/numpy.svg" alt="NumPy" />
-  <img src="assets/badges/pandas.svg" alt="Pandas" />
-  <img src="assets/badges/scikit-learn.svg" alt="Scikit-learn" />
-  <img src="assets/badges/jupyter.svg" alt="Jupyter" />
 </p>
 
-#### 💻 Languages
+#### Languages, Web & Databases
 <p>
   <img src="assets/badges/python.svg" alt="Python" />
   <img src="assets/badges/rust.svg" alt="Rust" />
   <img src="assets/badges/typescript.svg" alt="TypeScript" />
-  <img src="assets/badges/javascript.svg" alt="JavaScript" />
-  <img src="assets/badges/cpp.svg" alt="C++" />
-  <img src="assets/badges/lua.svg" alt="Lua" />
-  <img src="assets/badges/bash.svg" alt="Bash" />
-  <img src="assets/badges/latex.svg" alt="LaTeX" />
-</p>
-
-#### 🌐 Web, Desktop & Databases
-<p>
   <img src="assets/badges/fastapi.svg" alt="FastAPI" />
   <img src="assets/badges/react.svg" alt="React" />
-  <img src="assets/badges/nodejs.svg" alt="Node.js" />
-  <img src="assets/badges/html5.svg" alt="HTML5" />
-  <img src="assets/badges/css3.svg" alt="CSS3" />
-  <img src="assets/badges/qt-pyside6.svg" alt="Qt / PySide6" />
   <img src="assets/badges/postgresql.svg" alt="PostgreSQL" />
-  <img src="assets/badges/mysql.svg" alt="MySQL" />
-  <img src="assets/badges/sqlite.svg" alt="SQLite" />
-  <img src="assets/badges/mongodb.svg" alt="MongoDB" />
   <img src="assets/badges/redis.svg" alt="Redis" />
 </p>
 
-#### 🛠️ Tools & Environment
+#### Tools
 <p>
   <img src="assets/badges/linux.svg" alt="Linux" />
   <img src="assets/badges/neovim.svg" alt="Neovim" />
@@ -87,7 +66,7 @@
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <picture>
@@ -107,7 +86,7 @@
 
 ---
 
-<!-- Dev Quote (minimal / monochrome) -->
+<!-- Dev Quote -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" />
