@@ -17,10 +17,10 @@
 <!-- Quick Badges -->
 <p align="center">
   <a href="https://github.com/ntrThanh">
-    <img src="https://img.shields.io/badge/GitHub-ntrThanh-2E3440?style=for-the-badge&logo=github&logoColor=ECEFF4" alt="GitHub" />
+    <img src="assets/badges/github.svg" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Computer%20Vision%20%7C%20Edge%20AI-5E81AC?style=for-the-badge&labelColor=2E3440" alt="Focus CV & Edge AI" />
-  <img src="https://img.shields.io/badge/NLP-RAG%20%7C%20Multimodal-81A1C1?style=for-the-badge&labelColor=2E3440" alt="Focus NLP & RAG" />
+  <img src="assets/badges/focus-cv-edge-ai.svg" alt="Focus CV & Edge AI" />
+  <img src="assets/badges/focus-nlp-rag.svg" alt="Focus NLP & RAG" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2E3440,50:88C0D0,100:2E3440&height=2" alt="divider" />
@@ -38,51 +38,51 @@
 
 #### 🤖 AI, Computer Vision & Edge Runtime
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
-  <img src="https://img.shields.io/badge/Qualcomm%20AI%20Runtime-3253DC?style=for-the-badge&logo=qualcomm&logoColor=white" alt="Qualcomm AI Runtime" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=2E3440" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="assets/badges/pytorch.svg" alt="PyTorch" />
+  <img src="assets/badges/onnx.svg" alt="ONNX" />
+  <img src="assets/badges/qualcomm-ai-runtime.svg" alt="Qualcomm AI Runtime" />
+  <img src="assets/badges/opencv.svg" alt="OpenCV" />
+  <img src="assets/badges/ultralytics-yolo.svg" alt="Ultralytics YOLO" />
+  <img src="assets/badges/hugging-face.svg" alt="Hugging Face" />
+  <img src="assets/badges/numpy.svg" alt="NumPy" />
+  <img src="assets/badges/pandas.svg" alt="Pandas" />
+  <img src="assets/badges/scikit-learn.svg" alt="Scikit-learn" />
+  <img src="assets/badges/jupyter.svg" alt="Jupyter" />
 </p>
 
 #### 💻 Languages
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=2E3440" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/rust.svg" alt="Rust" />
+  <img src="assets/badges/typescript.svg" alt="TypeScript" />
+  <img src="assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/badges/cpp.svg" alt="C++" />
+  <img src="assets/badges/lua.svg" alt="Lua" />
+  <img src="assets/badges/bash.svg" alt="Bash" />
+  <img src="assets/badges/latex.svg" alt="LaTeX" />
 </p>
 
 #### 🌐 Web, Desktop & Databases
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=2E3440" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Qt%20%2F%20PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt / PySide6" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="assets/badges/fastapi.svg" alt="FastAPI" />
+  <img src="assets/badges/react.svg" alt="React" />
+  <img src="assets/badges/nodejs.svg" alt="Node.js" />
+  <img src="assets/badges/html5.svg" alt="HTML5" />
+  <img src="assets/badges/css3.svg" alt="CSS3" />
+  <img src="assets/badges/qt-pyside6.svg" alt="Qt / PySide6" />
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="assets/badges/mysql.svg" alt="MySQL" />
+  <img src="assets/badges/sqlite.svg" alt="SQLite" />
+  <img src="assets/badges/mongodb.svg" alt="MongoDB" />
+  <img src="assets/badges/redis.svg" alt="Redis" />
 </p>
 
 #### 🛠️ Tools & Environment
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=2E3440" alt="Linux" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="assets/badges/linux.svg" alt="Linux" />
+  <img src="assets/badges/neovim.svg" alt="Neovim" />
+  <img src="assets/badges/docker.svg" alt="Docker" />
+  <img src="assets/badges/git.svg" alt="Git" />
 </p>
 
 ---
