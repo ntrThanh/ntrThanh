@@ -7,9 +7,9 @@
 <p align="center">
   <a href="https://github.com/ntrThanh">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=88C0D0&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Web+%26+Systems;Love+everything!" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=88C0D0&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Backend+%26+Systems;Love+everything!" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Backend+%26+Systems;Love+everything!" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=5E81AC&center=true&vCenter=true&width=680&lines=Hi+there!+I'm+Nguyen+Trong+Thanh;Computer+Vision+%E2%80%A2+Document+AI+%E2%80%A2+Edge+AI;PyTorch+%E2%80%A2+ONNX+%E2%80%A2+Qualcomm+AI+Runtime;NLP+%E2%80%A2+RAG+%E2%80%A2+Backend+%26+Systems;Love+everything!" alt="Typing SVG" />
     </picture>
   </a>
 </p>
@@ -29,7 +29,7 @@
 
 - Working on Computer Vision, Document Analysis, Multi-Object Tracking, and Edge AI deployment (ONNX, Qualcomm AI Runtime).
 - Building NLP and Multimodal AI systems, including RAG, speech-to-text, and text-to-speech services.
-- Developing web, backend, and desktop tools with Python, Rust, TypeScript, and Neovim on Linux.
+- Developing backend and desktop tools with Python, Rust, FastAPI, and Neovim on Linux.
 
 ---
 
@@ -45,19 +45,11 @@
   <img src="assets/badges/numpy.svg" alt="NumPy" />
 </p>
 
-#### Languages, Web & Databases
+#### Languages, Backend & Tools
 <p>
   <img src="assets/badges/python.svg" alt="Python" />
   <img src="assets/badges/rust.svg" alt="Rust" />
-  <img src="assets/badges/typescript.svg" alt="TypeScript" />
   <img src="assets/badges/fastapi.svg" alt="FastAPI" />
-  <img src="assets/badges/react.svg" alt="React" />
-  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" />
-  <img src="assets/badges/redis.svg" alt="Redis" />
-</p>
-
-#### Tools
-<p>
   <img src="assets/badges/linux.svg" alt="Linux" />
   <img src="assets/badges/neovim.svg" alt="Neovim" />
   <img src="assets/badges/docker.svg" alt="Docker" />
@@ -70,17 +62,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ntrThanh&theme=nord_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ntrThanh&theme=nord_bright" />
-    <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ntrThanh&theme=nord_bright" alt="Profile Details" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ntrThanh&theme=nord&hide_border=false&border=4C566A" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ntrThanh&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=5E81AC&fire=BF616A&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=5E81AC&sideLabels=4C566A&dates=4C566A" />
-    <img width="500" src="https://streak-stats.demolab.com/?user=ntrThanh&background=ECEFF4&border=D8DEE9&stroke=D8DEE9&ring=5E81AC&fire=BF616A&currStreakNum=2E3440&sideNums=2E3440&currStreakLabel=5E81AC&sideLabels=4C566A&dates=4C566A" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg" />
+    <img width="100%" src="assets/analytics-light.svg" alt="GitHub Analytics" />
   </picture>
 </p>
 
