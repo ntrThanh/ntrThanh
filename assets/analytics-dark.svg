@@ -57,13 +57,13 @@
   <g transform="translate(310, 0)">
     <circle cx="0" cy="226" r="22.0" stroke="#30363D" stroke-width="3.2" fill="none" />
     <circle cx="0" cy="226" r="22.0" stroke="#88C0D0" stroke-width="3.2" stroke-linecap="round" fill="none"
-            stroke-dasharray="138.23 0.00" transform="rotate(-90 0 226)" />
+            stroke-dasharray="0.00 138.23" transform="rotate(-90 0 226)" />
     <g transform="translate(-6.5, 190) scale(0.54)">
       <path d="M12 2C12 2 7 7.2 7 12.2C7 15.6 9.4 18 12 18C14.6 18 17 15.6 17 12.2C17 10.6 16.3 9 15.5 7.8C15.3 9.2 14.3 10.2 13.4 10.2C14.1 8.2 13.8 5 12 2Z" fill="#BF616A" />
     </g>
-    <text x="0" y="232" text-anchor="middle" class="kpi-ring-val">56</text>
+    <text x="0" y="232" text-anchor="middle" class="kpi-ring-val">0</text>
     <text x="0" y="262" text-anchor="middle" class="kpi-accent">Current Streak</text>
-    <text x="0" y="279" text-anchor="middle" class="kpi-sub">Oct 24 – Dec 18</text>
+    <text x="0" y="279" text-anchor="middle" class="kpi-sub">No active streak</text>
   </g>
 
   <!-- Column 3: Longest Streak -->
