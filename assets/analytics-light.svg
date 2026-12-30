@@ -24,19 +24,19 @@
 
   <!-- Chart Header -->
   <text x="20" y="22"><tspan class="title">Contribution Activity</tspan><tspan class="subtitle">  ·  Last 12 months</tspan></text>
-  <text x="796" y="22" text-anchor="end" class="badge-num">1,283 contributions</text>
+  <text x="796" y="22" text-anchor="end" class="badge-num">1,286 contributions</text>
 
   <!-- Gridlines & Axes -->
   <line x1="42.0" y1="152.0" x2="796.0" y2="152.0" stroke="#D0D7DE" stroke-width="1" stroke-opacity="0.85" /><text x="34.0" y="155.5" text-anchor="end" class="axis">0</text><line x1="42.0" y1="99.0" x2="796.0" y2="99.0" stroke="#D0D7DE" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="3 4" /><text x="34.0" y="102.5" text-anchor="end" class="axis">300</text><line x1="42.0" y1="46.0" x2="796.0" y2="46.0" stroke="#D0D7DE" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="3 4" /><text x="34.0" y="49.5" text-anchor="end" class="axis">600</text>
   <text x="42.0" y="170.0" text-anchor="middle" class="axis">Jan</text><text x="110.5" y="170.0" text-anchor="middle" class="axis">Feb</text><text x="179.1" y="170.0" text-anchor="middle" class="axis">Mar</text><text x="247.6" y="170.0" text-anchor="middle" class="axis">Apr</text><text x="316.2" y="170.0" text-anchor="middle" class="axis">May</text><text x="384.7" y="170.0" text-anchor="middle" class="axis">Jun</text><text x="453.3" y="170.0" text-anchor="middle" class="axis">Jul</text><text x="521.8" y="170.0" text-anchor="middle" class="axis">Aug</text><text x="590.4" y="170.0" text-anchor="middle" class="axis">Sep</text><text x="658.9" y="170.0" text-anchor="middle" class="axis">Oct</text><text x="727.5" y="170.0" text-anchor="middle" class="axis">Nov</text><text x="796.0" y="170.0" text-anchor="middle" class="axis">Dec</text>
 
   <!-- Smooth Area & Curve -->
-  <path d="M 42.00 150.23 C 64.85 150.59, 87.70 151.12, 110.55 151.29 C 133.39 151.47, 156.24 151.47, 179.09 151.47 C 201.94 151.47, 224.79 151.35, 247.64 149.88 C 270.48 148.41, 293.33 142.64, 316.18 142.64 C 339.03 142.64, 361.88 151.12, 384.73 151.12 C 407.58 151.12, 430.42 151.12, 453.27 150.76 C 476.12 150.41, 498.97 150.04, 521.82 148.82 C 544.67 147.60, 567.52 148.69, 590.36 143.17 C 613.21 137.65, 636.06 124.68, 658.91 114.37 C 681.76 104.06, 704.61 90.02, 727.45 81.33 C 750.30 72.65, 773.15 68.61, 796.00 62.25 L 796.00 152.00 L 42.00 152.00 Z" fill="url(#areaGrad-light)" />
-  <path d="M 42.00 150.23 C 64.85 150.59, 87.70 151.12, 110.55 151.29 C 133.39 151.47, 156.24 151.47, 179.09 151.47 C 201.94 151.47, 224.79 151.35, 247.64 149.88 C 270.48 148.41, 293.33 142.64, 316.18 142.64 C 339.03 142.64, 361.88 151.12, 384.73 151.12 C 407.58 151.12, 430.42 151.12, 453.27 150.76 C 476.12 150.41, 498.97 150.04, 521.82 148.82 C 544.67 147.60, 567.52 148.69, 590.36 143.17 C 613.21 137.65, 636.06 124.68, 658.91 114.37 C 681.76 104.06, 704.61 90.02, 727.45 81.33 C 750.30 72.65, 773.15 68.61, 796.00 62.25" stroke="url(#lineGrad-light)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M 42.00 150.23 C 64.85 150.59, 87.70 151.12, 110.55 151.29 C 133.39 151.47, 156.24 151.47, 179.09 151.47 C 201.94 151.47, 224.79 151.35, 247.64 149.88 C 270.48 148.41, 293.33 142.64, 316.18 142.64 C 339.03 142.64, 361.88 151.12, 384.73 151.12 C 407.58 151.12, 430.42 151.12, 453.27 150.76 C 476.12 150.41, 498.97 150.04, 521.82 148.82 C 544.67 147.60, 567.52 148.69, 590.36 143.17 C 613.21 137.65, 636.06 124.68, 658.91 114.37 C 681.76 104.06, 704.61 90.11, 727.45 81.33 C 750.30 72.56, 773.15 68.26, 796.00 61.72 L 796.00 152.00 L 42.00 152.00 Z" fill="url(#areaGrad-light)" />
+  <path d="M 42.00 150.23 C 64.85 150.59, 87.70 151.12, 110.55 151.29 C 133.39 151.47, 156.24 151.47, 179.09 151.47 C 201.94 151.47, 224.79 151.35, 247.64 149.88 C 270.48 148.41, 293.33 142.64, 316.18 142.64 C 339.03 142.64, 361.88 151.12, 384.73 151.12 C 407.58 151.12, 430.42 151.12, 453.27 150.76 C 476.12 150.41, 498.97 150.04, 521.82 148.82 C 544.67 147.60, 567.52 148.69, 590.36 143.17 C 613.21 137.65, 636.06 124.68, 658.91 114.37 C 681.76 104.06, 704.61 90.11, 727.45 81.33 C 750.30 72.56, 773.15 68.26, 796.00 61.72" stroke="url(#lineGrad-light)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
 
   <!-- Peak Highlight -->
-  <circle cx="796.00" cy="62.25" r="4" fill="#5E81AC" stroke="#FFFFFF" stroke-width="2" />
-  <text x="790.0" y="52.3" text-anchor="end" class="peak">508</text>
+  <circle cx="796.00" cy="61.72" r="4" fill="#5E81AC" stroke="#FFFFFF" stroke-width="2" />
+  <text x="790.0" y="51.7" text-anchor="end" class="peak">511</text>
 
   <!-- Horizontal Divider -->
   <line x1="20" y1="186" x2="800" y2="186" stroke="#D8DEE9" stroke-width="1" stroke-opacity="0.7" />
@@ -48,7 +48,7 @@
 
   <!-- Column 1: Total Contributions -->
   <g transform="translate(110, 0)">
-    <text x="0" y="236" text-anchor="middle" class="kpi-val">1,525</text>
+    <text x="0" y="236" text-anchor="middle" class="kpi-val">1,528</text>
     <text x="0" y="262" text-anchor="middle" class="kpi-label">Total Contributions</text>
     <text x="0" y="279" text-anchor="middle" class="kpi-sub">Mar 2024 – Present</text>
   </g>
@@ -57,13 +57,13 @@
   <g transform="translate(310, 0)">
     <circle cx="0" cy="226" r="22.0" stroke="#E5E9F0" stroke-width="3.2" fill="none" />
     <circle cx="0" cy="226" r="22.0" stroke="#5E81AC" stroke-width="3.2" stroke-linecap="round" fill="none"
-            stroke-dasharray="7.41 130.82" transform="rotate(-90 0 226)" />
+            stroke-dasharray="9.87 128.36" transform="rotate(-90 0 226)" />
     <g transform="translate(-6.5, 190) scale(0.54)">
       <path d="M12 2C12 2 7 7.2 7 12.2C7 15.6 9.4 18 12 18C14.6 18 17 15.6 17 12.2C17 10.6 16.3 9 15.5 7.8C15.3 9.2 14.3 10.2 13.4 10.2C14.1 8.2 13.8 5 12 2Z" fill="#BF616A" />
     </g>
-    <text x="0" y="232" text-anchor="middle" class="kpi-ring-val">3</text>
+    <text x="0" y="232" text-anchor="middle" class="kpi-ring-val">4</text>
     <text x="0" y="262" text-anchor="middle" class="kpi-accent">Current Streak</text>
-    <text x="0" y="279" text-anchor="middle" class="kpi-sub">Dec 28 – Dec 30</text>
+    <text x="0" y="279" text-anchor="middle" class="kpi-sub">Dec 28 – Dec 31</text>
   </g>
 
   <!-- Column 3: Longest Streak -->
