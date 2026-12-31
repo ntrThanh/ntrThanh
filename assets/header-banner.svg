@@ -1,0 +1,62 @@
+<svg width="854" height="210" viewBox="0 0 854 210" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .text {
+      font-size: 44px;
+      font-weight: 700;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      fill: #FFFFFF;
+    }
+    .desc {
+      font-size: 18px;
+      font-weight: 500;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      fill: #F1F5F9;
+    }
+  </style>
+  <defs>
+    <linearGradient id="nordBright" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B6EA5" />
+      <stop offset="35%" stop-color="#5386C6" />
+      <stop offset="70%" stop-color="#6FA8DC" />
+      <stop offset="100%" stop-color="#88D0E4" />
+    </linearGradient>
+    <linearGradient id="nordSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5386C6" />
+      <stop offset="50%" stop-color="#7CB9DC" />
+      <stop offset="100%" stop-color="#9BE0F0" />
+    </linearGradient>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0D1117" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <g>
+    <path fill="url(#nordSoft)" opacity="0.45" d="M0 0L 0 145Q 213.5 190 427 160T 854 170L 854 0 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="-10s"
+        values="M0 0L 0 145Q 213.5 190 427 160T 854 170L 854 0 Z;M0 0L 0 160Q 213.5 130 427 130T 854 150L 854 0 Z;M0 0L 0 155Q 213.5 135 427 160T 854 175L 854 0 Z;M0 0L 0 145Q 213.5 190 427 160T 854 170L 854 0 Z"
+      />
+    </path>
+    <path fill="url(#nordBright)" opacity="0.96" d="M0 0L 0 135Q 213.5 170 427 145T 854 165L 854 0 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="0s"
+        values="M0 0L 0 135Q 213.5 170 427 145T 854 165L 854 0 Z;M0 0L 0 155Q 213.5 170 427 150T 854 140L 854 0 Z;M0 0L 0 170Q 213.5 145 427 170T 854 140L 854 0 Z;M0 0L 0 135Q 213.5 170 427 145T 854 165L 854 0 Z"
+      />
+    </path>
+  </g>
+
+  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="38%" class="text" filter="url(#textShadow)">Nguyen Trong Thanh</text>
+  <text text-anchor="middle" dominant-baseline="middle" x="50%" y="58%" class="desc" filter="url(#textShadow)">AI Engineer • Computer Vision • Edge AI • NLP</text>
+</svg>

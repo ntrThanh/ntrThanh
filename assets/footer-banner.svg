@@ -1,0 +1,42 @@
+<svg width="854" height="110" viewBox="0 0 854 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nordBright" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B6EA5" />
+      <stop offset="35%" stop-color="#5386C6" />
+      <stop offset="70%" stop-color="#6FA8DC" />
+      <stop offset="100%" stop-color="#88D0E4" />
+    </linearGradient>
+    <linearGradient id="nordSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5386C6" />
+      <stop offset="50%" stop-color="#7CB9DC" />
+      <stop offset="100%" stop-color="#9BE0F0" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(427, 55) scale(1, -1) translate(-427, -55)">
+    <path fill="url(#nordSoft)" opacity="0.45" d="M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="-10s"
+        values="M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z;M0 0L 0 82Q 213.5 65 427 65T 854 78L 854 0 Z;M0 0L 0 78Q 213.5 68 427 82T 854 92L 854 0 Z;M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z"
+      />
+    </path>
+    <path fill="url(#nordBright)" opacity="0.96" d="M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1"
+        calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="0s"
+        values="M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z;M0 0L 0 80Q 213.5 88 427 76T 854 70L 854 0 Z;M0 0L 0 88Q 213.5 72 427 88T 854 70L 854 0 Z;M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z"
+      />
+    </path>
+  </g>
+</svg>

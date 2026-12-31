@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C6E91,35:5E81AC,70:81A1C1,100:88C0D0&height=210&section=header&text=Nguyen%20Trong%20Thanh&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Edge%20AI%20%E2%80%A2%20NLP&descSize=18&descAlignY=58&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="assets/header-banner.svg" alt="Header Banner" />
 </p>
 
 <!-- Typing Effect -->
@@ -23,7 +23,7 @@
   <img src="assets/badges/focus-nlp-rag.svg" alt="Focus NLP & RAG" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:5E81AC,50:88C0D0,100:5E81AC&height=2" alt="divider" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:5386C6,50:88D0E4,100:5386C6&height=2" alt="divider" />
 
 ## About Me
 
@@ -81,5 +81,5 @@
 
 <!-- Footer Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C6E91,35:5E81AC,70:81A1C1,100:88C0D0&height=110&section=footer" alt="Footer Banner" />
+  <img width="100%" src="assets/footer-banner.svg" alt="Footer Banner" />
 </p>
