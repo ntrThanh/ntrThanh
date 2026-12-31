@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img width="100%" src="assets/header-ai.svg" alt="Header Banner" />
+  <img width="100%" src="assets/header-min.svg" alt="Header Banner" />
 </p>
 
 <!-- Typing Effect -->
@@ -23,7 +23,7 @@
   <img src="assets/badges/focus-nlp-rag.svg" alt="Focus NLP & RAG" />
 </p>
 
-<img width="100%" src="assets/divider-ai.svg" alt="divider" />
+<img width="100%" src="assets/divider-min.svg" alt="divider" />
 
 ## About Me
 
@@ -81,5 +81,5 @@
 
 <!-- Footer Banner -->
 <p align="center">
-  <img width="100%" src="assets/footer-ai.svg" alt="Footer Banner" />
+  <img width="100%" src="assets/footer-min.svg" alt="Footer Banner" />
 </p>
