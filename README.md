@@ -1,7 +1,4 @@
-<!-- Header Banner -->
-<p align="center">
-  <img width="100%" src="assets/header-min.svg" alt="Header Banner" />
-</p>
+<h1 align="center">Nguyen Trong Thanh</h1>
 
 <!-- Typing Effect -->
 <p align="center">
@@ -23,7 +20,7 @@
   <img src="assets/badges/focus-nlp-rag.svg" alt="Focus NLP & RAG" />
 </p>
 
-<img width="100%" src="assets/divider-min.svg" alt="divider" />
+---
 
 ## About Me
 
@@ -79,7 +76,3 @@
   </picture>
 </p>
 
-<!-- Footer Banner -->
-<p align="center">
-  <img width="100%" src="assets/footer-min.svg" alt="Footer Banner" />
-</p>
