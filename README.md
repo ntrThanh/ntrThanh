@@ -23,7 +23,7 @@
   <img src="assets/badges/focus-nlp-rag.svg" alt="Focus NLP & RAG" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:5386C6,50:88D0E4,100:5386C6&height=2" alt="divider" />
+<img width="100%" src="assets/divider.svg" alt="divider" />
 
 ## About Me
 

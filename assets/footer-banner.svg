@@ -1,42 +1,55 @@
-<svg width="854" height="110" viewBox="0 0 854 110" xmlns="http://www.w3.org/2000/svg">
+<svg width="854" height="84" viewBox="0 0 854 84" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="nordBright" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B6EA5" />
-      <stop offset="35%" stop-color="#5386C6" />
-      <stop offset="70%" stop-color="#6FA8DC" />
-      <stop offset="100%" stop-color="#88D0E4" />
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27538A" />
+      <stop offset="35%" stop-color="#3B74B8" />
+      <stop offset="72%" stop-color="#5398D4" />
+      <stop offset="100%" stop-color="#76CBE6" />
     </linearGradient>
-    <linearGradient id="nordSoft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5386C6" />
-      <stop offset="50%" stop-color="#7CB9DC" />
-      <stop offset="100%" stop-color="#9BE0F0" />
+    <linearGradient id="fStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#E0F7FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0.85" />
     </linearGradient>
+    <pattern id="fGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E0F2FE" stroke-width="0.6" stroke-opacity="0.14" />
+    </pattern>
+    <clipPath id="fClip">
+      <polygon points="34,6 820,6 848,30 848,66 832,78 22,78 6,66 6,30" />
+    </clipPath>
+    <filter id="fShadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0B192C" flood-opacity="0.4" />
+    </filter>
   </defs>
 
-  <g transform="translate(427, 55) scale(1, -1) translate(-427, -55)">
-    <path fill="url(#nordSoft)" opacity="0.45" d="M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z">
-      <animate
-        attributeName="d"
-        dur="20s"
-        repeatCount="indefinite"
-        keyTimes="0;0.333;0.667;1"
-        calcMode="spline"
-        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-        begin="-10s"
-        values="M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z;M0 0L 0 82Q 213.5 65 427 65T 854 78L 854 0 Z;M0 0L 0 78Q 213.5 68 427 82T 854 92L 854 0 Z;M0 0L 0 70Q 213.5 100 427 80T 854 88L 854 0 Z"
-      />
-    </path>
-    <path fill="url(#nordBright)" opacity="0.96" d="M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z">
-      <animate
-        attributeName="d"
-        dur="20s"
-        repeatCount="indefinite"
-        keyTimes="0;0.333;0.667;1"
-        calcMode="spline"
-        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
-        begin="0s"
-        values="M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z;M0 0L 0 80Q 213.5 88 427 76T 854 70L 854 0 Z;M0 0L 0 88Q 213.5 72 427 88T 854 70L 854 0 Z;M0 0L 0 65Q 213.5 90 427 72T 854 85L 854 0 Z"
-      />
-    </path>
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="854" height="84" fill="url(#fBg)" />
+    <rect x="0" y="0" width="854" height="84" fill="url(#fGrid)" />
+    <polygon points="0,0 190,0 140,84 0,84" fill="#A5F3FC" fill-opacity="0.10" />
+    <polygon points="664,0 854,0 854,84 714,84" fill="#E0F7FF" fill-opacity="0.14" />
+
+    <!-- Symmetric Angular Circuit Lines (cleanly outside center text) -->
+    <g stroke="#E0F7FF" stroke-opacity="0.62" stroke-width="1.2" fill="none">
+      <polyline points="22,42 94,42 114,25 186,25" />
+      <polyline points="48,59 116,59 134,44 198,44" />
+      <polyline points="832,42 760,42 740,25 668,25" />
+      <polyline points="806,59 738,59 720,44 656,44" />
+    </g>
+    <g fill="#E0F7FF">
+      <polygon points="186,21 190,25 186,29 182,25" />
+      <circle cx="198" cy="44" r="2.6">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+      </circle>
+      <polygon points="668,21 672,25 668,29 664,25" />
+      <circle cx="656" cy="44" r="2.6">
+        <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Center Signature -->
+    <polygon points="344,6 510,6 498,13 356,13" fill="#E0F7FF" fill-opacity="0.72" />
+    <text x="427" y="45" text-anchor="middle" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#FFFFFF" filter="url(#fShadow)">BUILDING INTELLIGENT SYSTEMS • EDGE TO CLOUD</text>
   </g>
+
+  <polygon points="34,6 820,6 848,30 848,66 832,78 22,78 6,66 6,30" fill="none" stroke="url(#fStroke)" stroke-width="1.6" />
 </svg>
